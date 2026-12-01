@@ -4,7 +4,7 @@
 <img src="./banner.svg" width="100%" alt="Almas Jafri banner" />
 
 <a href="https://github.com/ALMASJAFRI">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=40&lines=Backend+and+Full-Stack+Developer;Python+%7C+Django+%7C+.NET+Core+%7C+AI+Agents;Bloom+Filters+%E2%80%A2+JWT+Token+Versioning+%E2%80%A2+Hybrid+RAG;7+Months+of+Internship+Experience" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=40&lines=Backend+and+Full-Stack+Developer;Python+%7C+Django+%7C+.NET+Core+%7C+AI+Agents;Bloom+Filters+%E2%80%A2+JWT+Token+Versioning+%E2%80%A2+Hybrid+RAG;8+Months+of+Internship+Experience" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -26,7 +26,7 @@
 
 ### 👋 Professional Summary
 
-Backend and Full-Stack Developer with **7 months of internship experience** building **.NET Core APIs**, **SQL Server stored procedures**, and **Python automation systems**, alongside **3+ production Django and AI applications**.
+Backend and Full-Stack Developer with **8 months of internship experience** building **.NET Core APIs**, **SQL Server stored procedures**, and **Python automation systems**, alongside **3+ production Django and AI applications**.
 
 - 🔐 Enforcing **single sign-in** via **JWT token versioning**
 - ⚡ Scaling authentication endpoints with in-memory **Bloom filters** (0.01% false positive rate)
@@ -42,7 +42,7 @@ Backend and Full-Stack Developer with **7 months of internship experience** buil
 |:--|:--|
 | 💼 **Role** | Backend Developer Intern |
 | 🏢 **Company** | Brainpan Innovation |
-| ⏳ **Experience** | 7 months (Apr 2026 – Present) |
+| ⏳ **Experience** | 8 months (Apr 2026 – Present) |
 | 📍 **Location** | Lucknow, UP, India |
 | 🎓 **Education** | B.Tech CSE · BBDNIIT (AKTU) |
 | 🗓 **Batch** | Aug 2024 – May 2028 |
@@ -102,7 +102,7 @@ Backend and Full-Stack Developer with **7 months of internship experience** buil
 <div align="center">
 
 <img src="https://img.shields.io/badge/Backend%20Developer%20Intern-Brainpan%20Innovation-0ea5e9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Apr%202026%20%E2%80%93%20Present-7%20Months-22c55e?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Apr%202026%20%E2%80%93%20Present-8%20Months-22c55e?style=for-the-badge" />
 
 </div>
 
